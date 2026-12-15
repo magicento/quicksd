@@ -1,8 +1,9 @@
 # QuickSD 版本记录
 
-当前版本 1.8.3 · macOS Apple Silicon
+当前版本 1.8.4 · macOS Apple Silicon
 ## 各版本下载
 
+- [v1.8.4](https://github.com/magicento/quicksd/releases/tag/v1.8.4)
 - [v1.8.3](https://github.com/magicento/quicksd/releases/tag/v1.8.3)
 - [v1.8.2](https://github.com/magicento/quicksd/releases/tag/v1.8.2)
 - [v1.8.1](https://github.com/magicento/quicksd/releases/tag/v1.8.1)
